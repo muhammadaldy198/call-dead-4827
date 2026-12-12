@@ -1,7 +1,7 @@
 import pathlib
 
 
-TEXT = "ERR_CALL/BATTERY_1_PERCENT: the call will now be continued by shouting."
+TEXT = "ERR_CALL/BATTERY_1_PERCENT: your call continues now at full shouting volume."
 
 
 def save_entry(path="/output/entry.txt"):
